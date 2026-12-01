@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="417" viewBox="0 0 720 417" role="img" aria-labelledby="title desc">
+<title id="title">Policy retrieval by method</title>
+<desc id="desc">Counts out of 30. First chunks 3 at rank one and 4 in the top five. BM25 27 and 29. Character vectors 27 and 29. Hybrid 28 and 29.</desc>
+<rect width="100%" height="100%" rx="14" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="719" height="416" rx="13.5" fill="none" stroke="#d4e1e9"/>
+<g fill="#183048" font-family="system-ui, -apple-system, sans-serif">
+<text x="28" y="39" font-size="23" font-weight="700">Policy retrieval by method</text>
+<text x="28" y="64" font-size="13" fill="#4a6276">Scripted local run · 30 labeled synthetic questions</text>
+<rect x="227" y="87" width="13" height="13" rx="3" fill="#19746b"/>
+<text x="248" y="98" font-size="13">Expected section ranked first</text>
+<rect x="453" y="87" width="13" height="13" rx="3" fill="#4065a3"/>
+<text x="474" y="98" font-size="13">Expected section in top five</text>
+<line x1="227" y1="114" x2="227" y2="360" stroke="#d9e4eb"/>
+<text x="227" y="378" text-anchor="middle" font-size="12" fill="#4a6276">0</text>
+<line x1="297.833" y1="114" x2="297.833" y2="360" stroke="#d9e4eb"/>
+<text x="297.833" y="378" text-anchor="middle" font-size="12" fill="#4a6276">5</text>
+<line x1="368.667" y1="114" x2="368.667" y2="360" stroke="#d9e4eb"/>
+<text x="368.667" y="378" text-anchor="middle" font-size="12" fill="#4a6276">10</text>
+<line x1="439.5" y1="114" x2="439.5" y2="360" stroke="#d9e4eb"/>
+<text x="439.5" y="378" text-anchor="middle" font-size="12" fill="#4a6276">15</text>
+<line x1="510.333" y1="114" x2="510.333" y2="360" stroke="#d9e4eb"/>
+<text x="510.333" y="378" text-anchor="middle" font-size="12" fill="#4a6276">20</text>
+<line x1="581.167" y1="114" x2="581.167" y2="360" stroke="#d9e4eb"/>
+<text x="581.167" y="378" text-anchor="middle" font-size="12" fill="#4a6276">25</text>
+<line x1="652" y1="114" x2="652" y2="360" stroke="#d9e4eb"/>
+<text x="652" y="378" text-anchor="middle" font-size="12" fill="#4a6276">30</text>
+<text x="28" y="140" font-size="14" font-weight="550">First chunks in corpus order</text>
+<rect x="227" y="121" width="42.5" height="12" rx="2" fill="#19746b"/>
+<text x="276.5" y="131" font-size="12" font-weight="650">3</text>
+<rect x="227" y="137" width="56.6667" height="12" rx="2" fill="#4065a3"/>
+<text x="290.667" y="147" font-size="12" font-weight="650">4</text>
+<text x="28" y="197" font-size="14" font-weight="550">BM25</text>
+<rect x="227" y="178" width="382.5" height="12" rx="2" fill="#19746b"/>
+<text x="616.5" y="188" font-size="12" font-weight="650">27</text>
+<rect x="227" y="194" width="410.833" height="12" rx="2" fill="#4065a3"/>
+<text x="644.833" y="204" font-size="12" font-weight="650">29</text>
+<text x="28" y="254" font-size="14" font-weight="550">Character vectors</text>
+<rect x="227" y="235" width="382.5" height="12" rx="2" fill="#19746b"/>
+<text x="616.5" y="245" font-size="12" font-weight="650">27</text>
+<rect x="227" y="251" width="410.833" height="12" rx="2" fill="#4065a3"/>
+<text x="644.833" y="261" font-size="12" font-weight="650">29</text>
+<text x="28" y="311" font-size="14" font-weight="550">Hybrid</text>
+<rect x="227" y="292" width="396.667" height="12" rx="2" fill="#19746b"/>
+<text x="630.667" y="302" font-size="12" font-weight="650">28</text>
+<rect x="227" y="308" width="410.833" height="12" rx="2" fill="#4065a3"/>
+<text x="644.833" y="318" font-size="12" font-weight="650">29</text>
+<text x="439.5" y="399" text-anchor="middle" font-size="13" fill="#4a6276">Questions meeting the metric</text>
+</g>
+</svg>
