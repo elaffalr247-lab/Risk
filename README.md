@@ -8,7 +8,7 @@ The current entry point is a 37-cell notebook. The local runner executes the exp
 
 For an existing setup, run `.venv/bin/python run_risk.py` from the project directory. Open `risk-executed.ipynb` to see each cell’s output.
 
-For a fresh setup, start in a directory that contains `run_risk.py` and `Another_copy_of_risk.ipynb`. The verified environment used Python 3.12.13. The upstream lab package supports Python 3.11 through 3.13.
+For a fresh setup, clone this repository or choose **Code → Download ZIP** on GitHub. Open the project directory that contains `run_risk.py` and `Another_copy_of_risk.ipynb`. The verified environment used Python 3.12.13. The upstream lab package supports Python 3.11 through 3.13.
 
 ```bash
 mkdir -p .local
@@ -40,6 +40,15 @@ The setup commands fetch the upstream files and Python packages. After setup, th
 2. Skips the Colab-specific repository clone, directory change, and installation commands. The runner uses the prepared local dependencies instead.
 3. Selects the rule-based scripted model. Cell 9 compares that provider with the same stand-in behind the lab’s FastAPI endpoint. The runner uses localhost HTTP when the port is available and an in-process request to the same app when the port is unavailable.
 4. Saves printed output, errors, and displayed tables to `risk-executed.ipynb`. A cell exception stops the run and returns a nonzero exit status. Individual checks that print `FAIL` appear in the output even if the notebook finishes.
+
+### Demo walkthrough
+
+Run `python run_risk.py` from the prepared virtual environment. A complete run prints `Cell 37: completed` and writes `risk-executed.ipynb`. Open that file in a notebook viewer to show the following outputs.
+
+1. **Cells 14 and 22–23.** Show the validated incident record and the simulated `B27` risk lookup. Compare the valid result with the invalid-route and timeout examples.
+2. **Cells 30–33.** Explain how the search methods rank the expected policy section. Cell 32 reports **28 of 30** first-place matches for hybrid search. Cell 33 breaks the results down by language.
+3. **Cells 34–37.** Show the evacuation question, the four retrieved passages, and why the scripted model returned `NOT_IN_CORPUS`. In cell 37, excluding P31 improves in-force citations from **27 of 30** to **28 of 30**.
+4. **Cell 11 and the evaluation notes.** Explain that a complete execution can include failed behavioral checks. The prompt checks failed in the scripted run, and the results below report search and citation performance on synthetic fixtures.
 
 ## How the prototype works
 
@@ -113,6 +122,12 @@ flowchart TD
 Risk uses `wasil.TOOLS` in its token-budget example. Its notebook evaluates its own answer and incident examples separately from `Wasil.answer()`. The upstream web-service starter provides `/health` and `/ask`. Risk currently runs as a notebook, and the endpoint exercised in cell 9 is the scripted model interface. [Upstream starter and documentation](https://github.com/SDAIAAcademy/ae-203/tree/ba00f32aa651c0ed76e0c929ca916b63806a404f/labs/capstone)
 
 ## Evaluation
+
+### Model training and metric scope
+
+The released Risk notebook contains no model-training or fine-tuning step, trained model weights, training logs, or train/validation/test split. The local runner selects a rule-based provider supplied by AE-203. The notebook builds search indexes from the policy corpus, including keyword statistics and character-vector weights.
+
+**Training accuracy is unavailable for this release.** Hit@1, Hit@5, and MRR measure policy retrieval on the labeled questions. The citation checks measure the scripted replies on the same set. The separate 92.5% field-accuracy example uses handcrafted records to illustrate schema evaluation.
 
 ### Measured local results
 
